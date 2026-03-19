@@ -4,7 +4,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=220&section=header&text=Rajeev%20Anand&fontSize=65&fontColor=58a6ff&fontAlignY=35&desc=Data%20Scientist%20%7C%20AI%20Engineer%20%7C%20NLP%20Specialist&descSize=18&descColor=8b949e&descAlignY=55&animation=fadeIn"/>
 
 <!-- TYPING ANIMATION -->
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&random=false&width=650&height=100&lines=%F0%9F%94%AC+Building+Production+ML+Systems+Since+2016;%F0%9F%A4%96+5%2B+Government+Chatbots+Deployed;%F0%9F%93%8A+10%2C000%2B+Articles+Processed+Daily;%F0%9F%9A%80+Turning+Data+into+Decisions" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&random=false&width=650&height=100&lines=%F0%9F%94%AC+Building+Production+ML+Systems+Since+2022;%F0%9F%A4%96+5%2B+Government+Chatbots+Deployed;%F0%9F%93%8A+10%2C000%2B+Articles+Processed+Daily;%F0%9F%9A%80+Turning+Data+into+Decisions" alt="Typing SVG" /></a>
 
 <br/>
 
@@ -27,7 +27,7 @@ class RajeevAnand:
         self.name        = "Rajeev Anand"
         self.role        = "Data Scientist & AI Engineer"
         self.location    = "Gurgaon, India"
-        self.experience  = "8+ years"
+        self.experience  = "7+ years"
         self.currently   = "Leading NLP & AI initiatives @ Vcreatek Consulting"
         self.passion     = "Building AI systems that serve millions"
 
@@ -193,7 +193,7 @@ Intelligent blog writing assistant that generates high-quality, contextually rel
 
 ```
 📍 2024 — Present    ╔══════════════════════════════════════════════════════╗
-                     ║  🏢 Data Engineer & Team Lead                       ║
+                     ║  🏢 Data Scientist & Team Lead                       ║
                      ║  📌 Vcreatek Consulting Services                    ║
                      ║  🎯 Leading NLP team • Gov chatbots • AI platforms  ║
                      ╚══════════════════════════════════════════════════════╝
